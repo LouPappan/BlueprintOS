@@ -1,0 +1,21 @@
+{
+  "name": "blueprint-os",
+  "version": "1.0.0",
+  "description": "Blueprint OS - Personal Discipline Operating System",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'No build step needed - static HTML app'",
+    "cap:sync": "npx cap sync",
+    "cap:open": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/ios": "^6.1.0",
+    "@nicepkg/capacitor-healthkit": "^1.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0"
+  },
+  "author": "Lou Pappan",
+  "license": "PRIVATE"
+}
